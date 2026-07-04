@@ -122,7 +122,7 @@ The application includes:
 
 ## 👩‍💻 Developed By
 
-**Hema Sree**
+**Hemasree**
 
 GitHub: https://github.com/hemasree200807
 
